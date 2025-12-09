@@ -31,15 +31,15 @@ Design and deploy a highly complex AWS VPC architecture using **Terraform**, whe
 
 ### 1. Create VPC
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154123.png)
+![](Screenshot5202025-12-09%20154123.png)
 
 ------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154202.png)
+![](Screenshot%202025-12-09%20154202.png)
 
 ------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154219.png)
+![](Screenshot%202025-12-0952054219.png)
 
 -------
 
@@ -47,27 +47,27 @@ Design and deploy a highly complex AWS VPC architecture using **Terraform**, whe
 
 Create a internet gateway
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154242.png)
+![](CScreenshot%202025-12-09%20154242.png)
 
 -----------------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154304.png)
+![](Screenshot%202025-12-09520154304.png)
 
 ----------------------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154314.png)
+![](Screenshot%202025-12-09%20154314.png)
 
 Attach the IGW to VPC
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154327.png)
+![](Screenshot5202025-12-09520154327.png)
 
 -----
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154339.png)
+![](Screenshot%202025-12-09%20154339.png)
 
 -------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154352.png)
+![](Screenshot%202025-12-09%20154352.png)
 
 ------
 
@@ -77,37 +77,37 @@ Here are the cidr calculations assigned as per the requirements
 
 1.  10.0.0.0/24
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154502.png)
+![](Screenshot%202025-12-09%20154502.png)
 
 -----
 
 2.  10.0.16.0/20
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154532.png)
+![](Screenshot%202025-12-09%20154532.png)
 
 ------
 
 3.  10.0.32.0/19
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154600.png)
+![](CScreenshot%202025-12-09%20154600.png)
 
 -------------
 
 4.  10.0.64.0/22
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154632.png)
+![](Screenshot5202025-12-09520154632.png)
 
 -------------
 
 5. 10.0.68.0/23
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154651.png)
+![](Screenshot%202025-12-09%20154651.png)
 
 -----------------
 
 6.  10.0.96.0/19
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 154725.png)
+![](Screenshot%202025-12-09%20154725.png)
 
 --------------
 
@@ -116,55 +116,55 @@ Here are the cidr calculations assigned as per the requirements
 Assign CIDR blocks based on IP capacity and distribute across multiple AZs.
 Example for Public Subnet 01:
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 155152.png)
+![](Screenshot%202025-12-09520155152.png)
 
 ------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 155209.png)
+![](Screenshot5202025-12-09%20155209.png)
 
 ------------------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 155220.png)
+![](Screenshot%202025-12-09%20155220.png)
 
 ------
 
 Repeat similarly for other subnets in different availability zones.
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 155949.png)
+![](Screenshot%202025-12-09%20155949.png)
 
 --------------------
 
 ### 5. Route Tables
 Create 6 Route tables 3 for public and 3 for private
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160048.png)
+![](Screenshot%202025-12-09%20160048.png)
 
 ------
 
 Repeat same process to create remaining route tables
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160239.png)
+![](Screenshot%202025-12-09%20160239.png)
 
 --------
 
 Now lets route igw to public subnets to do that 
 Edit routes and add your ip address and igw you want to assign
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160303.png)
+![](Screenshot%202025-12-09%20160303.png)
 
 --------------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160321.png)
+![](Screenshot%202025-12-09%20160321.png)
 
 ------
 
 Associate Subnet
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160337.png)
+![](Screenshot%202025-12-09%20160337.png)
 
 -----------
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160347.png)
+![](Screenshot%202025-12-09%20160347.png)
 
 ---------------
 
