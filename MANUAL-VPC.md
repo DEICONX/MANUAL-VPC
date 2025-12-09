@@ -170,7 +170,7 @@ Associate Subnet
 
 For private route tables Just associate private subnets and leave routes as default that is local
 
-![](C:\Users\jagan\OneDrive\Pictures\Screenshots\Screenshot 2025-12-09 160546.png)
+![](Screenshot%202025-12-09%20160546.png)
 
 
 
